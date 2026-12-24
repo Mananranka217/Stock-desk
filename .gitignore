@@ -1,0 +1,9 @@
+# Downloaded market data and filings are not part of this repository
+app/data/
+app/xdata/
+raw/
+*.jsonl
+*.log
+__pycache__/
+node_modules/
+.DS_Store

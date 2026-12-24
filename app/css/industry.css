@@ -1,0 +1,4 @@
+/* Styles used only by industry.js */
+.industry-t th button{white-space:nowrap}.industry-r{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));border-block:1px solid var(--rule);margin:14px 0 18px}.industry-r>div{padding:10px 0}.industry-r small{display:block;color:var(--mute);font-size:14px}.industry-r b{font-size:19px;font-variant-numeric:tabular-nums}
+.industry-s{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px 28px}.industry-s p{margin-top:4px;font-size:15px}
+.industry-b{display:inline-block;width:70px;height:8px;background:var(--panel);margin-right:8px;vertical-align:middle}.industry-b i{display:block;height:100%;background:var(--c1)}

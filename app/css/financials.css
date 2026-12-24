@@ -1,0 +1,17 @@
+/* Styles used only by financials.js */
+.fin-grow{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px 32px;align-items:start}.fin-grow table{font-size:15px}.fin-grow caption{text-align:left;font-weight:600;padding:0 0 6px}.fin-grow td{padding:7px 0}
+.fin-notes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 36px}.fin-notes li{border-top:1px solid var(--rule);padding:10px 0;display:grid;grid-template-columns:74px 1fr;gap:12px}.fin-notes b{display:block}.fin-notes .tag{justify-self:start;align-self:start}
+.fin-bar{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;margin-bottom:10px}.fin-bar .seg{gap:4px}.fin-bar .seg button,.fin-bar .seg .btn{min-height:38px;padding:6px 12px;font-size:14.5px}
+.fin-wide{max-width:none}
+#tbl.fin-tab{overflow:auto;max-height:min(78vh,820px);border-bottom:1px solid var(--rule)}
+#tbl.fin-tab tbody td{padding-block:1px}#tbl.fin-tab tbody td.fin-h{padding:14px 10px 4px}.fin-tab table{border-collapse:separate;border-spacing:0;font-size:14.5px}.fin-tab th,.fin-tab td{padding:7px 10px}
+.fin-tab thead th{position:sticky;top:0;background:var(--bg);z-index:2;vertical-align:bottom;color:var(--ink);border-bottom:2px solid var(--ink)}.fin-tab thead th small{display:block;font-weight:400}
+.fin-tab .name{min-width:190px;max-width:270px;white-space:normal;z-index:1}.fin-tab thead th.name{z-index:3}
+.fin-tab .name>div{display:flex;align-items:center;gap:2px}.fin-tab .fin-x{flex:none;width:36px;min-height:36px;margin-left:-8px;border:0;background:none;font-size:15px;color:var(--link)}.fin-tab .fin-i{flex:none;width:28px}
+.fin-tab .fin-r{border:0;background:none;text-align:left;padding:4px 6px;min-height:36px;border-radius:3px;line-height:1.3}.fin-tab .fin-r:hover{text-decoration:underline}.fin-tab .fin-r[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.fin-tab tr.fin-b .fin-r,.fin-tab tr.fin-b td{font-weight:600}.fin-tab tr.fin-s .name>div{padding-left:18px}.fin-tab tr.fin-s td{color:var(--mute)}.fin-tab tr.fin-s td.name .fin-r{color:inherit}.fin-tab tr.fin-s .fin-r[aria-pressed=true]{color:var(--bg)}
+.fin-tab tbody td{height:38px}.fin-tab tbody tr:hover td{background:var(--panel)}.fin-tab .fin-gap{background:color-mix(in srgb,var(--ink) 5%,var(--bg));color:var(--mute)}.fin-tab td.fin-h{text-align:left;font-weight:600;color:var(--mute)}
+.fin-tab td em{font-style:normal;font-size:13.5px;display:block}
+.fin-key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin:6px 0 2px}.fin-key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}.fin-key button{border:0;background:none;min-height:36px;padding:0 4px;color:var(--link);text-decoration:underline}
+.fin-foot{margin-top:10px;display:grid;gap:5px}.fin-foot p{max-width:96ch}.fin-def{margin-top:12px}.fin-def summary{cursor:pointer;min-height:36px;padding:7px 0;color:var(--link)}.fin-def dl{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:0 18px;margin:0;font-size:14.5px}.fin-def dt,.fin-def dd{border-top:1px solid var(--rule);padding:7px 0;margin:0}.fin-def dt{font-weight:600}
+@media(max-width:600px){.fin-tab .name{width:46vw;min-width:150px;max-width:46vw}.fin-notes li{grid-template-columns:1fr;gap:4px}.fin-def dl{grid-template-columns:1fr}.fin-def dd{border:0;padding-top:0}.fin-tab .fin-x{width:36px}.fin-tab .fin-i{width:6px}.fin-tab tr.fin-s .name>div{padding-left:4px}}
