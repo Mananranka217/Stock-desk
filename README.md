@@ -4,7 +4,9 @@
 
 Stock desk is a research app for companies listed on India's National Stock Exchange (NSE). It covers about 2,660 stocks and brings prices, results, ownership, filings and comparisons into one place. There is no sign-up.
 
-![Compare over time](docs/compare.png)
+[![Get the walkthrough video](docs/video.jpg)](https://github.com/Mananranka217/Stock-desk/raw/main/docs/stock-desk-walkthrough.mp4)
+
+**[Download the walkthrough video](https://github.com/Mananranka217/Stock-desk/raw/main/docs/stock-desk-walkthrough.mp4)** (1 min 24 s, 9 MB), with a voice and captions. It shows closing prices of 24 December 2026.
 
 ## What works today
 
@@ -20,6 +22,22 @@ Stock desk is a research app for companies listed on India's National Stock Exch
 | **Ownership and filings** | Shareholding, funds, insider trades, pledges, call summaries | Full shareholding history for only 63 companies, and stored call transcripts for four |
 | **Score** | Six parts, adjustable weights, an open backtest | **It does not pick winners.** See below |
 | **Watchlist, alerts, portfolio** | Kept in your browser | No phone or email alerts |
+
+## Snapshots
+
+**Company overview:** key ratios against the industry, and the year's biggest price moves
+
+![Company overview](docs/overview.png)
+
+**Screener:** typed rules, with the matching companies below
+
+![Screener](docs/screener.png)
+
+**Compare:** up to five companies over any dates
+
+![Compare over time](docs/compare.png)
+
+**Industries:** a whole industry first, then its stocks
 
 ![Industry page](docs/industry.png)
 
@@ -75,7 +93,7 @@ pipeline/
   core/build.py          Turns parsed filings into company files
   sections/              Extra data for each section, and the score backtest
 tests/                   Tests for each section
-docs/                    Screenshots
+docs/                    Screenshots and the video
 ```
 
 Try the query language tests, which need no data:
